@@ -4,11 +4,12 @@ use std::io;
 fn password() -> String {
     let mut buffer = String::new();
     io::stdin().read_line(&mut buffer).unwrap();
-    if buffer.trim().is_empty() {
+    let buffer = buffer.trim();
+    if buffer.is_empty() {
         println!("Password is empty");
     }
     
-    buffer.trim().to_string()
+    buffer 
 }
 
 fn main() {
