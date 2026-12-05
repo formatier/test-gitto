@@ -1,5 +1,9 @@
 use std::io;
 
+fn greeter(msg: &str) {
+    println!("Hello: {}", msg);
+use std::io;
+
 //TODO: Security patch here
 fn password() -> String {
     let mut buffer = String::new();
@@ -13,5 +17,7 @@ fn password() -> String {
 }
 
 fn main() {
-    println!("Hello, world!");
+    let message = "Gornny".to_string();
+    greeter(&message);
+    greeter(&message);
 }
