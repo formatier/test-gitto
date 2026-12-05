@@ -1,3 +1,9 @@
+fn greeter(msg: &str) {
+    println!("Hello: {}", msg);
+}
+
 fn main() {
-    println!("Hello, world!");
+    let message = "Gornny".to_string();
+    greeter(&message);
+    greeter(&message);
 }
