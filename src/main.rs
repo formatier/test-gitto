@@ -2,7 +2,7 @@ use std::io;
 
 fn greeter(msg: &str) {
     println!("Hello: {}", msg);
-use std::io;
+}
 
 //TODO: Security patch here
 fn password() -> String {
@@ -13,7 +13,7 @@ fn password() -> String {
         println!("Password is empty");
     }
     
-    buffer 
+    buffer.to_string()
 }
 
 fn main() {
